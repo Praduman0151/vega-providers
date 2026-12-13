@@ -1,9 +1,9 @@
 [
   {
-    "display_name": "EXAMPLE",
-    "value": "example",
+    "display_name": "VegaMovies29",
+    "value": "vegamovies29",
     "version": "1.0",
-    "icon": "",
+    "icon": "https://vegamovies29.co.in/favicon.ico",
     "type": "global",
     "hasSettings": true,
     "disabled": false
